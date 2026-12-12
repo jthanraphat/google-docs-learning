@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: 'Google Sans', 'Noto Sans Thai', sans-serif;
+    background-color: #f8f9fa;
+    color: #202124;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  button,
+  input,
+  select,
+  textarea {
+    font-family: 'Google Sans', 'Noto Sans Thai', sans-serif;
+  }
+}
+
+/* Google Docs subtle scrollbar for horizontal mobile toolbars */
+.toolbar-scroll::-webkit-scrollbar {
+  height: 5px;
+}
+
+.toolbar-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.toolbar-scroll::-webkit-scrollbar-thumb {
+  background: #dadce0;
+  border-radius: 9999px;
+}
+
+.toolbar-scroll::-webkit-scrollbar-thumb:hover {
+  background: #bdc1c6;
+}
